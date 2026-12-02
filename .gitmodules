@@ -641,3 +641,6 @@
 [submodule "projects/Expression-based_polygenic_score_from_the_amygdala_5HTT_gene_networ"]
 	path = projects/Expression-based_polygenic_score_from_the_amygdala_5HTT_gene_networ
 	url = https://github.com/conpdatasets/Expression-based_polygenic_score_from_the_amygdala_5HTT_gene_networ
+[submodule "projects/cbig_myotonic_dystrophy_wgs"]
+	path = projects/cbig_myotonic_dystrophy_wgs
+	url = https://github.com/conpdatasets/cbig_myotonic_dystrophy_wgs.git
